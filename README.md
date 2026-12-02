@@ -6,11 +6,6 @@ Backend engineer working mostly in Python and Go. I build API-first services on 
 [![LinkedIn][LinkedIn]](https://www.linkedin.com/in/atfhshm)
 [![X][X]](https://x.com/atfhshm)
 
-## Projects
-
-- **[dj-starter](https://github.com/atfhshm/dj-starter-1)**. Django starter kit for API-first backends. Ships with DRF, OpenAPI docs, Celery and Celery Beat, Redis caching, optional Channels websockets, S3-compatible storage and English/Arabic i18n.
-- **[glowme](https://github.com/atfhshm/glowme-server)**. Appointment booking platform. Providers manage services and availability, customers book them. Django REST Framework, PostgreSQL and Celery on the backend, React 19 and TypeScript on the frontend.
-
 ## Stack
 
 ![Python][Python]
