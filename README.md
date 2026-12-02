@@ -38,7 +38,8 @@ My name is Atef Hesham and, I'm an experienced software engineer with hands-on e
 
 ### GitHub Stats
 
-[![Atef's GitHub stats](https://github-readme-stats.vercel.app/api?username=atfhshm)](https://github.com/anuraghazra/github-readme-stats)
+![GitHub stats](./profile/stats.svg)
+![Top languages](./profile/top-langs.svg)
 
 [Python]: https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
 [Go]: https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white
