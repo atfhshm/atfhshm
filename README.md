@@ -8,14 +8,20 @@ Backend engineer working mostly in Python and Go. I build API-first services on 
 
 ## Stack
 
-![Python][Python]
-![Go][Go]
-![TypeScript][TypeScript]
-![Django][Django]
-![FastAPI][FastAPI]
-![Celery][Celery]
-![PostgreSQL][Postgres]
-![Redis][Redis]
+**Languages**
+
+![Python][Python] ![Go][Go] ![TypeScript][TypeScript]
+
+**Backend**
+
+![Django][Django] ![FastAPI][FastAPI] ![Celery][Celery]
+
+**Data**
+
+![PostgreSQL][Postgres] ![Redis][Redis]
+
+**Frontend**
+
 ![React][React]
 
 ## GitHub stats
